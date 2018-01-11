@@ -1,6 +1,4 @@
-# Semana 1
-
-## Análisis de Algoritmos
+# Introducción
 
 Hoy en día hacemos uso de dispositivos digitales en casi todo lo que hacemos, pero antes de que existiera si quiera el primer computador, los algoritmos ya estaban allí, y estos son el alma de la computación como la conocemos actualmente.
 
