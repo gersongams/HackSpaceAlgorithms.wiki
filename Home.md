@@ -1,6 +1,10 @@
 <h1 align="center">
-    Bienvenido al CoreUpgrade 2018 de Hackspace
+    HackSpace
 </h1>
+
+<h2 align="center">
+    Bienvenido al CoreUpgrade 2018
+</h2>
 
 ***
 
