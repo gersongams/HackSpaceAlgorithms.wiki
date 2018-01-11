@@ -1,6 +1,4 @@
-# Semana2.md
-
-## Estructuras de Datos
+# Estructuras de Datos
 
 Luego de haber visto una introducción acerca de los algoritmos y el análisis de la complejidad de los mismos pasemos a otro tema muy importante, ahora vamos a hablar acerca de las estructuras de datos y su importancia a la hora de solucionar un problema.
 
