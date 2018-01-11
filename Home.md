@@ -37,7 +37,7 @@ En esta wiki encontrarás tutoriales y artículos que te ayudaran a completar lo
 ## Semana 3
 
 * [Clase 3 - Algoritmos de Ordenamiento](https://github.com/gersongams/HackSpaceAlgorithms/wiki/Semana-3)
-* [Reto 3](https://github.com/gersongams/HackSpaceAlgorithms/wiki/Reto-2)
+* [Reto 3](https://github.com/gersongams/HackSpaceAlgorithms/wiki/Reto-3)
 
 ## Semana 4
 
