@@ -1,4 +1,4 @@
-## ¿Cual es la complejidad de tiempo de la función example()?
+## 1. ¿Cual es la complejidad de tiempo de la función example()?
 
 ```c++
 int example(int n)
@@ -11,7 +11,7 @@ int example(int n)
 }
 ```
 
-## ¿Cual es la complejidad de tiempo de la función example2()?
+## 2. ¿Cual es la complejidad de tiempo de la función example2()?
 
 void example2(int n, int arr[])
 {
@@ -21,7 +21,7 @@ void example2(int n, int arr[])
             j++;
 }
 
-## ¿Cuál es la mejor complejidad de tiempo de bubbleSort?
+## 3. ¿Cuál es la mejor complejidad de tiempo de bubbleSort?
 
 
 
