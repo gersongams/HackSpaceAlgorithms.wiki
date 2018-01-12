@@ -412,3 +412,11 @@ En la siguiente tabla se puede observar la complejidad de cada algoritmo en cada
 <p align="center"> 
 <img src="https://github.com/gersongams/HackSpaceAlgorithms/blob/master/images/tabla.png">
 </p>
+
+De esta gráfica podemos observar que algunos algoritmos son más lentos cuando el tamaño de entrada empieza a crecer:
+
+<p align="center"> 
+<img src="https://ka-perseus-images.s3.amazonaws.com/8cd7b462a39017c99f86558ff3256aca517837c3.png">
+</p>
+
+Podemos observar que algoritmos como BubbleSort e InsertioSort tienden a demorarse más cuando el conjunto de entrada es muy grande y en el peor de los casos toma más tiempo que otros algoritmos como MergeSort y QuickSort, en la siguiente semana veremos por qué estos algoritmos son más eficientes en algunos casos.
