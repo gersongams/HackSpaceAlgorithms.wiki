@@ -13,6 +13,7 @@ int example(int n)
 
 ## 2. ¿Cual es la complejidad de tiempo de la función example2()?
 
+```c++
 void example2(int n, int arr[])
 {
     int i = 0, j = 0;
@@ -20,6 +21,7 @@ void example2(int n, int arr[])
         while(j < n && arr[i] < arr[j])
             j++;
 }
+```
 
 ## 3. ¿Cuál es la mejor complejidad de tiempo de bubbleSort?
 
