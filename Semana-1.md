@@ -68,16 +68,16 @@ En la siguiente tabla se tiene como se representan algunos funciones con la nota
 
 funcion | Notación O() 
 --- | --- 
-1 | O(1)
-5124 | O(1)
-3n + 5 | O(n)
-92n + 2 | O(n)
-2*log(n) + 12 | O(log(n))
-n*log(n) + log(n) + 12 | O(n*log(n))
-4n^2 + 7 | O(n^2)
-5n^2 + 6n + 123 | O(n^2)
-n^3 + log(n) + 12 | O(n^3)
-2^n + n^10 + log(n) | O(2^n)
+T(n) = 1 | O(1)
+T(n) = 5124 | O(1)
+T(n) = 3n + 5 | O(n)
+T(n) = 92n + 2 | O(n)
+T(n) = 2*log(n) + 12 | O(log(n))
+T(n) = n*log(n) + log(n) + 12 | O(n*log(n))
+T(n) = 4n^2 + 7 | O(n^2)
+T(n) = 5n^2 + 6n + 123 | O(n^2)
+T(n) = n^3 + log(n) + 12 | O(n^3)
+T(n) = 2^n + n^10 + log(n) | O(2^n)
 
 Lo interesante de esta notación es que nos permite comparar varios algoritmos equivalentes sin preocuparnos de hacer pruebas de rendimiento que dependen del hardware utilizado. Es decir, ante resultados equivalentes podemos elegir el algoritmo que sea más eficaz, que lo será siempre independientemente del hardware si el conjunto de datos es lo suficientemente grande.
 
