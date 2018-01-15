@@ -1,5 +1,5 @@
 <h1 align="center">
-    HackSpace
+    Hackspace - Algoritmos
 </h1>
 
 <h2 align="center">
