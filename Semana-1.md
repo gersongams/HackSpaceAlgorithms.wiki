@@ -15,6 +15,7 @@ No es necesario que aprendas C++ pero si deseas referencias de este lenguaje pue
 
 En caso de no tener un compilador para C++ pueden usar:
 
+* https://ideone.com/
 * https://www.onlinegdb.com/online_c++_compiler
 * http://cpp.sh
 * https://www.codechef.com/ide
@@ -87,6 +88,8 @@ Ahora veamos algunos ejemplos de casos de tiempo de ejecución.
 
 Un algoritmo se dice que correrá a tiempo constante si requiere el mismo tiempo independientemente del tamaño de entrada.
 
+[código](https://ideone.com/Qbaz9F)
+
 ```c++
 #include <iostream>
 using namespace std;
@@ -112,6 +115,8 @@ Se dice que un algoritmo correrá con tiempo lineal si el tiempo de ejecución e
 
 En el siguiente ejemplo es el algoritmo de búsqueda lineal:
 
+[codigo](https://ideone.com/n4laat)
+
 ```c++
 #include <iostream>
 using namespace std;
@@ -121,6 +126,7 @@ using namespace std;
 // X es el número a buscar
 int LinearSearch (int arr[],int n, int x){
     int i;
+    // Hará un recorrido por todo el array de tamaño "n" en el peor de los casos
     for (i=0; i<n; i++) {
         if(arr[i] == x){
             return i;
@@ -150,7 +156,9 @@ int main (){
 
 Se dice que un algoritmo correrá en tiempo logaritmico si el tiempo de ejecución es proporcional al logaritmo del tamaño de entrada.
 
-El siguiente ejemplo es el algoritmo de búsqueda binaria:
+El siguiente ejemplo es el algoritmo de [búsqueda binaria](https://es.wikipedia.org/wiki/B%C3%BAsqueda_binaria#Rendimiento):
+
+[código](https://ideone.com/HQ2ac3)
 
 ```c++
 #include <iostream>
@@ -200,13 +208,15 @@ Se dice que un algoritmo correrá en tiempo cuadrático si el tiempo de ejecuci�
 
 Esto es común en algoritmos que involucran iteraciones anidadas sobre el conjunto de datos. Mientras más anidada sea la iteración el resultado va creciendo en O(n^3), O(n^4), etc.
 
+[código](https://ideone.com/xBv7rI)
+
 ```c++
 #include <iostream>
 using namespace std;
 // Esta función verifica si un array contiene duplicados
 bool contieneDuplicados(int arr[], int n){
     int i,j;
-
+    // Este bucle hace n*n recorridos para encontrar duplicados
     for (i=0;i<n;i++){
         for (j=0;j<n;j++){
             if( i==j )
@@ -217,7 +227,6 @@ bool contieneDuplicados(int arr[], int n){
     }
     return false;
 }
-
 
 int main () {
     int arr[] = {3, 8, 20, 34, 52, 322, 322};
@@ -238,6 +247,7 @@ int main () {
 Se dice que un algoritmo correrá en tiempo exponencial si el tiempo de ejecución crece de manera exponencial es decir que su complejidad se va duplicando en cada paso.
 
 El siguiente ejemplo es la clásica y famosa función de fibonacci (recursiva):
+[codigo](https://ideone.com/wFCfvW)
 
 ```c++
 #include <iostream>
@@ -247,9 +257,11 @@ int fibonacci(int n){
     if( n<=1 ){
         return n;
     }
+    // En este caso se hace una llamada recursiva a la función de fibonacci
+    // En cada llamada se hacen 2 llamadas más y asi recursivamente es decir tenemos
+    // 1+2+4+8+16... = 2^n -1 llamadas = O(2^n) 
     return fibonacci(n-1) + fibonacci(n-2);
 }
-
 
 int main () {
     // Si probamos con N=100 vemos que demora bastante 
